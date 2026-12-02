@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+pair (0), sample (8)-> expected (0, 0)
+pair (2), sample (-8)-> expected (4, 0)
+pair (4), sample (8)-> expected (4, -4)
+pair (6), sample (-8)-> expected (4, -4)
+$finish called at time : 97 ns : File "D:/VivadoProjects/digital_rf_receiver/digital_rf_receiver.srcs/sim_1/new/decimated_top_sim.v" Line 84

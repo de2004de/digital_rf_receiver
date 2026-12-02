@@ -1,0 +1,15 @@
+.Xil/
+*.cache/
+*.gen/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/**
+!digital_rf_receiver.sim/sim_1/
+!digital_rf_receiver.sim/sim_1/behav/
+!digital_rf_receiver.sim/sim_1/behav/xsim/
+!digital_rf_receiver.sim/sim_1/behav/xsim/simulate.log
+*.jou
+*.wdb
+*.str
+/vivado*.log
